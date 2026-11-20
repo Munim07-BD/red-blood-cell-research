@@ -1,0 +1,71 @@
+# ------------------------------------------------------------
+# Chula RBC-12 Dataset
+#
+# Tracked (NOT ignored):
+#   Dataset/        - blood smear images (.jpg)
+#   Label/          - per-image annotations (.txt)
+#   RBC Diseases/   - images grouped by disease
+#   LICENSE, README.md, Paper.pdf
+# ------------------------------------------------------------
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# ---- Windows ----
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Python / notebooks (if you add training code) ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- ML outputs (models, runs, generated splits) ----
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.cache
+
+# ---- Archives (re-downloaded copies of the dataset) ----
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ---- Make sure the dataset itself is never ignored ----
+!Dataset/
+!Dataset/**
+!Label/
+!Label/*.txt
+!RBC Diseases/
+!RBC Diseases/**
+!LICENSE
+!README.md
+!Paper.pdf
+
+# ...but still drop macOS junk inside those folders
+**/.DS_Store
+**/._*
