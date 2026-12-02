@@ -96,7 +96,6 @@ where `x` and `y` are the cell centre in pixels and `class` is one of:
 
 ## Citation
 
-If you use the dataset, please cite the original paper:
 
 ```bibtex
 @misc{naruenatthanaset2021red,
