@@ -1,0 +1,3 @@
+definition,unit,lower_tertile,upper_tertile,n_training_units
+quadrant_median_label_nn,px (smaller = more crowded),46.22131859234598,74.21711671416782,1633
+tile_blob_density,blobs per 160x160 tile (larger = more crowded),4.0,6.0,5244
